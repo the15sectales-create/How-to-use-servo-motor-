@@ -1,0 +1,14 @@
+#include <Servo.h> //this imports the library/
+
+Servo myServo;  
+
+void setup() {
+  myServo.attach(9);  
+}
+
+void loop() {
+
+
+  myServo.write(180);   // Turn to 180 degrees
+          
+}
